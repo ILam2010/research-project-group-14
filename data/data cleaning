@@ -1,0 +1,37 @@
+Data Cleaning Procedures
+
+The following procedures are used to prepare the collected questionnaire responses
+
+1 Checking Completeness
+
+The collected responses are examined to identify unanswered questions and incomplete submissions. Particular attention is given to questions directly related to the research objectives and digital skill assessment.
+
+2 Identifying Duplicate Responses
+
+The dataset is reviewed for duplicate submissions to prevent the same response from being counted more than once. Any suspected duplicate entries is examined before a decision is made.
+
+3 Checking Consistency
+
+Responses are reviewed to identify inconsistent or invalid entries. The response values will also be checked to make sure that they follow the intended questionnaire structure and available response options.
+
+4 Removing Identifying Information
+
+Personal or identifying information will be excluded from the analytical dataset to maintain participant confidentiality. The prepared dataset will contain only the information necessary for the research analysis.
+
+5 Organizing the Dataset
+
+The responses will be organized into a structured format suitable for analysis. Relevant variables will be arranged consistently to support the calculation of percentages, average scores, and frequency distributions.
+
+ Treatment of Missing Values
+
+Missing values refer to questions or variables for which participants did not provide responses.
+
+The following approach will be used when handling missing information:
+
+Identification: Unanswered questions and incomplete submissions will be identified during data inspection.
+
+Assessment: Missing values will be examined to determine whether they affect important research variables.
+
+Treatment: Missing responses will not automatically be replaced with assumed values. Incomplete responses will be handled according to their relevance and the extent of missing information.
+
+Documentation: Any records excluded or retained because of missing information will be documented to maintain transparency in the analysis process.
