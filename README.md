@@ -43,3 +43,62 @@ This mixed-methods study investigates digital skill gaps and training needs amon
    ```bash
    git clone <your-repository-url>
    cd <your-repository-name>
+   Assessing Digital Skill Gaps Among Information Systems
+Undergraduates at Addis Ababa University
+1. Project Overview
+This research focuses on assessing the digital skill gaps among Information Systems
+undergraduate students at Addis Ababa University. The study focuses on identifying the
+differences between students' current digital skills and the skills required in the modern
+workplace after graduation. After the information is collected, the research proposes a practical
+training framework to improve students' digital competencies and workplace readiness.
+2. Research Questions
+1. What is the current level of digital skills among Information Systems undergraduate
+students at Addis Ababa University?
+2. What training framework can be proposed to close the identified digital skill gaps and
+improve students' workplace readiness?
+3. Research Objectives
+● Assess the current digital skills of Information Systems students.
+● Identify the gaps between students' existing skills and workplace requirements.
+● Identify students' digital skills training needs.
+● Propose a training framework to improve students' workplace readiness.
+4. Research Methodology
+The study follows a mixed-methods approach, combining quantitative and qualitative data
+collection.
+Quantitative Data:
+A structured questionnaire was used to collect information from Information Systems
+undergraduate students. It focuses on their current digital skills, perceived importance of
+different skills, workplace readiness, challenges, and training preferences.
+Qualitative Data:
+Interviews with instructors are identified as a planned source of qualitative information to gain
+additional insights into students' digital skills and workplace preparation.
+5. Questionnaire Description
+The questionnaire covers the following digital skill areas:
+● Spreadsheets and Excel
+● Programming
+● Database management and SQL
+● Data analysis and visualization
+● Version control (Git and GitHub)
+● Collaboration platforms
+● Professional networking (LinkedIn)
+● Cloud computing
+● Cybersecurity
+● Systems analysis and design
+● AI coding agents
+It also collects information about students' confidence, university preparation, training needs,
+preferred training formats, and barriers to participating in additional training.
+6. Data Collection Progress
+The questionnaire responses have been collected and exported into CSV format.
+Current Data Collection Status:
+Description Resul
+t
+Total responses collected 118
+Respondents who agreed to
+participate 118
+Questionnaire columns 41
+Data format CSV
+The collected responses will be used to identify students' current digital skill levels, training
+needs, and areas requiring improvement. The exact questionnaire distribution method and
+collection dates will be added after confirmation from the research team.
+7. Data Privacy and Integrity
+The collected questionnaire does not ask or require any personal information. No missing
+responses will be replaced with invented information.
