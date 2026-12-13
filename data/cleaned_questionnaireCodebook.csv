@@ -1,0 +1,3 @@
+column_name,description
+respondent_id,Study ID R001 to R118
+raw_row_index,1-based row index in Questionnaire_response.csv
