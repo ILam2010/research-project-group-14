@@ -20,18 +20,20 @@ This study assesses digital skill gaps, workplace readiness, learning barriers, 
 - **Specific Objective 3:** Translate empirical findings and student preferences into a three-stage (Year 2, Year 3, and Year 4) training framework covering modules, delivery methods, scheduling, certification, and evaluation.
 
 ## Group Members, Handles, and Responsibilities
-All five team members contribute across the research lifecycle; the table below merges member details, GitHub handles, and primary responsibilities:
 
-| Name | Student ID | GitHub Handle | Primary Responsibility |
+All five team members contribute to every stage of the research process. The assignments below indicate each member's primary responsibility, not exclusive tasks.
+
+| Team Member | Student ID | GitHub Handle | Primary Responsibility |
 | :--- | :--- | :--- | :--- |
 | Feven Biruk | UGR/5878/17 | `@feven1598` | Research Background and Related Literature: Organize the research background, review relevant literature, and manage references. |
 | Fraol Masresha | UGR/1952/17 | `@Frajuan18` | Research Methodology: Document the research design, participants, sampling approach, pilot study, and data collection procedures. |
 | Hanna Wondwosen | UGR/2612/17 | `@hanuweyy` | Questionnaire and Data Collection: Lead questionnaire development, manage Google Forms, coordinate survey distribution, and organize collected data. |
 | Hewan Yared | UGR/4580/17 | `@hewan8988-stack` | Data Analysis: Prepare and clean the dataset, analyze survey responses, and present findings using tables and charts. |
-| Ilili Fikadu | UGR/9095/17 | `@ILam2010` | Thematic Analysis, Framework Synthesis, Report Integration & GitHub Coordination: Synthesize open-ended thematic findings and the training framework, integrate report sections, and maintain the GitHub repository and deliverables. |
+| Ilili Fikadu | UGR/9095/17 | `@ILam2010` | Report Integration and GitHub Coordination: Organize report sections, maintain the GitHub repository, and coordinate project documentation and deliverables. |
 
 ### Shared Responsibilities
-All members participate in research planning, review research materials, support data collection and interpretation, refine the proposed three-stage training framework, and review the final report, AI usage declaration, and presentation.
+
+All members participate in research planning, review research materials, support data collection and interpretation, contribute to the proposed training framework, and review the final report and presentation.
 
 ## Key Findings Summary (`n = 118`)
 - **Overall & Cohort Proficiency:** Overall mean proficiency is `1.37` (`SD = 0.67`) on a `0–4` scale, rising from `1.13` in Year 2 (`n = 44`) and `1.32` in Year 3 (`n = 48`) to `1.88` in Year 4 (`n = 26`) (`+66.1%` over Year 2). Male respondents average `1.48` vs. `1.28` for female respondents. Year 3 dips below Year 2 in cloud computing (`0.60` vs. `0.82`), data analysis and visualization (`0.73` vs. `0.91`), and cybersecurity basics (`0.73` vs. `1.07`).
