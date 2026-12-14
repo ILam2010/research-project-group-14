@@ -102,3 +102,18 @@ collection dates will be added after confirmation from the research team.
 7. Data Privacy and Integrity
 The collected questionnaire does not ask or require any personal information. No missing
 responses will be replaced with invented information.
+## Team Responsibilities and Task Distribution
+
+All five team members contribute to every stage of the research process. The assignments below indicate each member's primary responsibility, not exclusive tasks.
+
+| Team Member | Primary Responsibility |
+|---|---|
+| Feven Biruk | Research Background and Related Literature: Organize the research background, review relevant literature, and manage references. |
+| Fraol Masresha | Research Methodology: Document the research design, participants, sampling approach, pilot study, and data collection procedures. |
+| Hanna Wondwosen | Questionnaire and Data Collection: Lead questionnaire development, manage Google Forms, coordinate survey distribution, and organize collected data. |
+| Hewan Yared | Data Analysis: Prepare and clean the dataset, analyze survey responses, and present findings using tables and charts. |
+| Ilili Fikadu | Report Integration and GitHub Coordination: Organize report sections, maintain the GitHub repository, and coordinate project documentation and deliverables. |
+
+### Shared Responsibilities
+
+All members participate in research planning, review research materials, support data collection and interpretation, contribute to the proposed training framework, and review the final report and presentation.
